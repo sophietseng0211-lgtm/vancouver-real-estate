@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An editorial introduction to Vancouver's urban real estate, zoning, development, and housing.">
+  <title>Vancouver Real Estate | Urban Development & Housing</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="index.html">VANCOUVER<br><span>REAL ESTATE</span></a>
+    <p class="tagline">Urban Development &amp; Housing</p>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="current" href="index.html">Home</a>
+      <a href="development.html">Development</a>
+      <a href="housing.html">Housing</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button">
+  ☾
+</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="assets/vancouver-hero.jpg" srcset="assets/vancouver-hero-2x.jpg 2x" width="745" height="320" alt="Vancouver's downtown skyline beside the water with mountains in the distance" loading="lazy">
+      <div class="hero-copy">
+        <p class="eyebrow">A CITY IN TRANSFORMATION</p>
+        <h1>Vancouver<br><em>Urban Real Estate</em></h1>
+        <p class="hero-deck">Zoning, development, and the future of housing.</p>
+        <a class="text-link light-link" href="development.html">Explore the topic <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="intro-grid">
+      <div>
+        <p class="eyebrow">THE BIG PICTURE</p>
+        <h2>A city shaped by limited land and changing needs.</h2>
+      </div>
+      <div class="prose">
+        <p>Vancouver is a useful place to examine the relationship between real estate and city planning. Its setting between the Pacific Ocean, the Fraser River, and the North Shore mountains gives the metropolitan area a distinctive geography. Within the city, housing, transportation, public space, and commercial activity compete for land. These pressures make decisions about what can be built—and where—especially consequential.</p>
+        <p>This website looks at three connected questions: how land-use rules shape development, how new projects change the built environment, and whether additional housing can improve affordability. Rather than treating a building as an isolated investment, the pages consider real estate as part of a larger urban system.</p>
+      </div>
+    </section>
+<section class="interactive-section">
+  <p class="eyebrow">INTERACTIVE CITY GUIDE</p>
+  <h2>Explore Vancouver's urban future.</h2>
+
+  <p id="cityFact">
+    Vancouver's geography makes land-use planning important.
+  </p>
+
+  <button id="factButton" type="button">
+    Discover another fact
+  </button>
+
+  <button id="accentButton" type="button">
+    Change accent color
+  </button>
+</section>
+    <section class="media-feature" aria-labelledby="video-title">
+      <div>
+        <p class="eyebrow">A SHORT CITY INTRODUCTION</p>
+        <h2 id="video-title">Seeing the city as an urban system.</h2>
+        <p>Vancouver's skyline, neighbourhoods, and waterfront show how geography, development, and housing intersect.</p>
+      </div>
+      <video controls preload="metadata" width="960" height="540" poster="assets/vancouver-hero.jpg">
+        <source src="assets/vancouver-introduction.mp4" type="video/mp4">
+        Your browser does not support the video element.
+      </video>
+    </section>
+    <section class="feature-grid" aria-label="Explore the website">
+      <article class="feature-card">
+        <img src="assets/development.jpg" srcset="assets/development-2x.jpg 2x" width="220" height="285" alt="Contemporary glass residential building surrounded by trees" loading="lazy">
+        <div class="card-copy">
+          <p class="eyebrow">01 / POLICY</p>
+          <h3>Zoning &amp; Development</h3>
+          <p>How land-use rules influence building form, density, and change.</p>
+          <a href="development.html" class="text-link">Read the page →</a>
+        </div>
+      </article>
+      <article class="feature-card">
+        <img src="assets/housing.jpg" srcset="assets/housing-2x.jpg 2x" width="240" height="260" alt="Residential towers along Vancouver's waterfront" loading="lazy">
+        <div class="card-copy">
+          <p class="eyebrow">02 / PEOPLE</p>
+          <h3>Housing &amp; Affordability</h3>
+          <p>How supply, demand, and location shape housing choices.</p>
+          <a href="housing.html" class="text-link">Read the page →</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>VANCOUVER REAL ESTATE</span>
+    <span>Academic topic project · Sophie Tseng</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>
